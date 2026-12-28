@@ -37,13 +37,13 @@ catalog:
   vite: 8.3.8
   react: 19.3.1
   react-dom: 19.3.1
-  "@base-ui/react": 1.9.0
+  "@base-ui/react": 1.10.0
   tailwindcss: 4.3.5
   "@tailwindcss/vite": 4.3.5
-  "@types/react": 19.3.0
+  "@types/react": 19.3.4
   "@types/react-dom": 19.3.0
   "@types/node": 26.6.6
-  react-email: 6.11.12
+  react-email: 6.11.23
   "@playwright/test": 1.65.1
   foldkit: 0.170.0
   "@foldkit/ui": 0.170.0
